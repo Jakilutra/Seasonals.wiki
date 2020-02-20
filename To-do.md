@@ -2,9 +2,9 @@
 
 ### Pairings_Positioner_Tool
 
-* Add Round Dropdown (alter winners/losers text of winner bracket)
-* Input/Output code
+* Add Theme dropdown code
+* Add Round dropdown code (alter winners/losers text of winner bracket)
+* Add Sizes dropdown code
 * Round 1 Display (facepalm)
-* Eventually add sizes dropdown and do appropriate adjustments
-* Siphon off CSS?
-* Theme selector
+* Add Input/Output code
+* Add line counts of each text area.
