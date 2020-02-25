@@ -2,7 +2,7 @@
 
 ### Pairings_Constructor_Tool
 
-* Add Behaviour of odd/even dropdowns: odd: switch to odd; even: switch to even and increment by one.
+* Add Behaviour of odd/even dropdowns – odd: switch to odd; even: switch to even and increment by one.
 * Add localStorage for Size, Round, Method dropdowns; input/output boxes; and reverse checkbox.
 * Add Round dropdown code (alter winners/losers text of winner bracket, remove rounds depending on size).
 * Add line counts for each text area (and validation that each textarea has the right number of lines/pairings).
