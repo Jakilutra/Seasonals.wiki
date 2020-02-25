@@ -1,6 +1,6 @@
 # Seasonals To-do List
 
-### Pairings_Positioner_Tool
+### Pairings_Constructor_Tool
 
 * Behaviour of 1.0/1.5x dropdowns: switch to appropriate sizes.
 * Behaviour of odd/even dropdowns: odd: switch to odd; even: switch to even and increment by one.
