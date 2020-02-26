@@ -2,7 +2,6 @@
 
 ### Pairings_Constructor_Tool
 
-* Add Preview text (copy text directly from smogon bracketmaker here; output will be pasted here) for reverse.
 * Trim empty lines when copying.
 * Limit of 192 lines for each quadrant and 768 lines for output.
 * Add localStorage for size, even/odd, round, method dropdowns and input/output boxes.
