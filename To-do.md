@@ -2,7 +2,6 @@
 
 ### Pairings_Constructor_Tool
 
-* Trim empty lines when copying.
 * Limit of 192 lines for each quadrant and 768 lines for output.
 * Add localStorage for size, even/odd, round, method dropdowns and input/output boxes.
 * Add round dropdown code (alternate winners/losers text of winner bracket, remove rounds depending on size).
