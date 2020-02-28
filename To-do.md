@@ -13,3 +13,4 @@
     * The two different methods
     * Allow a single player as opposed to pairings.
     * Allow Byes.
+    * Reverse functionality.
