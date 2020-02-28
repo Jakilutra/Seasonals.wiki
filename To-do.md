@@ -2,7 +2,6 @@
 
 ### Pairings_Constructor_Tool
 
-* Add localStorage for input and output boxes.
 * Remove rounds in round drop-down depending on size selected.
 * Add line counts for each text area.
 * Validation that each textarea has the right number of lines that follow the correct format.
