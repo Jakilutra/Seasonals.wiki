@@ -2,7 +2,6 @@
 
 ### Pairings_Constructor_Tool
 
-* Remove rounds in round drop-down depending on size selected.
 * Maximum Limit of 96 lines (95 \n) for each quadrant and 384 lines (383 \n +horizontal lines/headings) for output.
 * Add line counts for each text area:
     * Sizes, Round, 1.5x Multiplier determining the allowed maximum.
