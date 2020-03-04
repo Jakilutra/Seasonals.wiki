@@ -3,7 +3,7 @@
 ### Pairings_Constructor_Tool
 
 * Add line counts for each text area:
-    * Sizes, Round, 1.5x Multiplier determining the allowed maximum.
+    * Round, Parity, 1.5x Multiplier determining the allowed maximum.
     * Allow for heading lines for output.
 * Add input/output code:
     * Validation that each textarea has the right number of lines, vs each line, 2 @s each line.
