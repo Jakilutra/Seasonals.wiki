@@ -2,10 +2,10 @@
 
 ### Pairings_Constructor_Tool
 
-* Maximum Limit of 96 lines (95 \n) for each quadrant and 384 lines (383 \n +horizontal lines/headings) for output.
 * Add line counts for each text area:
     * Sizes, Round, 1.5x Multiplier determining the allowed maximum.
     * Validation that each textarea has the right number of lines that follow the correct format.
+    * Maximum Limit of 96 lines (95 \n) for each quadrant and 384 lines (383 \n +horizontal lines/headings) for output.
 * Add input/output code:
     * Odd Rounds
     * Even Rounds 
