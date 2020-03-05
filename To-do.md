@@ -4,7 +4,8 @@
 
 * Add line counts for each text area:
     * Round, Parity, 1.5x Multiplier determining the allowed maximum.
-    * Allow for heading lines for output.
+    * Allow for heading lines in output.
+    * Delete if 96 and 384 lines are exceeded.
 * Add input/output code:
     * Validation that each textarea has the right number of lines, vs each line, 2 @s each line.
     * Odd Rounds
