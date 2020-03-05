@@ -3,7 +3,7 @@
 ### Pairings_Constructor_Tool
 
 * Add line counts for each text area:
-    * Update text on button (e.g. [96/96] pairings)
+    * Update text on button (e.g. Construct 384 pairings, De-construct [0/384] pairings)
     * Allow for heading lines in output.
     * Delete if 96 and 384 lines are exceeded.
     * Make the " vs " delimiter more robust. (possibly add extra non-breakable spaces)
