@@ -5,7 +5,7 @@
 * Add line counts for each text area:
     * Allow for heading lines in output.
     * Delete if 96 and 384 lines are exceeded.
-    * Make the " vs " delimiter more robust. (possibly use add extra non-breakable spaces)
+    * Make the " vs " delimiter more robust. (possibly add extra non-breakable spaces)
 * Add input/output code:
     * Validation that each textarea has the right number of lines, vs each line, 2 @s each line.
     * Odd Rounds
