@@ -5,7 +5,6 @@
 * Add input/output code:
     * Validation that each textarea has the right number of lines, vs each line, 2 @s each line.
     * Odd Rounds
-    * Even Rounds 
     * The two different methods
     * Allow a single player as opposed to pairings.
     * Allow Byes.
