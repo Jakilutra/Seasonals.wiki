@@ -11,7 +11,6 @@
     * @ On/Off
     * Reverse functionality - Clear 4 boxes when checked, clear output when unchecked.
 * Additions to Text area:
-    * Allow for heading lines in output.
     * Delete if 96 and 384 lines are exceeded.
     * Make the " vs " delimiter more robust. (possibly add extra non-breakable spaces)
 * URL parse and replace.
