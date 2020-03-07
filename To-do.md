@@ -13,4 +13,5 @@
 * Additions to Text area:
     * Delete if 96 and 384 lines are exceeded.
     * Make the " vs " delimiter more robust. (possibly add extra non-breakable spaces)
+* Add non-breakable spaces to [ ] to transition from 0.5 / 0.5 to 96/96 to 1/1
 * URL parse and replace.
