@@ -2,6 +2,7 @@
 
 ### Pairings_Constructor_Tool
 
+* Set input heading area width.
 * Add input/output code:
     * Validation that each textarea has the right number of lines, vs each line, 2 @s each line.
     * Odd Rounds
