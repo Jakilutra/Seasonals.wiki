@@ -9,7 +9,7 @@
     * Allow a single player as opposed to pairings.
     * Allow Byes.
     * @ On/Off
-    * Reverse functionality - Clear 4 boxes when checked, clear output when unchecked.
+    * Reverse functionality
 * Additions to Text area:
     * Delete if 96 and 384 lines are exceeded.
     * Make the " vs " delimiter more robust. (possibly add extra non-breakable spaces)
