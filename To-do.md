@@ -4,7 +4,7 @@
 
 * Add input/output code:
     * Validation that each textarea has the right number of lines, vs each line, 2 @s each line.
-    * The two different methods
+    * The stack method.
     * Allow a single player as opposed to pairings.
     * Allow Byes.
     * @ On/Off
