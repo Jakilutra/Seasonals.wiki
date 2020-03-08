@@ -9,6 +9,7 @@
     * Allow Byes.
     * @ On/Off
     * Reverse functionality
+        * Update current line numbers.
 * Additions to Text area:
     * Delete if 96 and 384 lines are exceeded.
     * " vs " delimiter non-break space update.
