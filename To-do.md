@@ -13,4 +13,4 @@
     * Delete if 96 and 384 lines are exceeded.
     * " vs " delimiter more robust update.
 * Add non-breakable spaces to [ ] to transition from 0.5 / 0.5 to 96/96 to 1/1
-* Extract from URL feature.
+* Extract pairings from bracketmaker URL.
