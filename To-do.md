@@ -2,7 +2,7 @@
 
 ### Pairings_Constructor_Tool
 
-* Add input/output code:
+* Add to input/output code:
     * Validation that each textarea has the right number of lines, vs each line, 2 @s each line.
     * The stack method.
     * Allow a single player as opposed to pairings.
@@ -11,6 +11,6 @@
     * Reverse functionality
 * Additions to Text area:
     * Delete if 96 and 384 lines are exceeded.
-    * " vs " delimiter more robust update.
+    * " vs " delimiter non-break space update.
 * Add non-breakable spaces to [ ] to transition from 0.5 / 0.5 to 96/96 to 1/1
 * Extract pairings from bracketmaker URL.
