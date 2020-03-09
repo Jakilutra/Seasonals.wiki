@@ -3,7 +3,6 @@
 ### Pairings_Constructor_Tool
 
 * Add to input/output code:
-    * Boolean for when button is clicked, which then triggers the output when a drop down option is selected.
     * Validation that each textarea has the right number of lines, vs each line, 2 @s each line.
     * The stack method.
     * Allow a single player as opposed to pairings.
