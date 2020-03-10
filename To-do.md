@@ -2,7 +2,6 @@
 
 ### Pairings_Constructor_Tool
 
-* Add R2, R3 etc. to input titles.
 * Settings Footer in output.
 * Add to input/output code:
     * Validation that each textarea has the right number of lines, vs each line, 2 @s each line.
