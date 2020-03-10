@@ -13,8 +13,6 @@
         * Update current line numbers.
         * Settings Footer takes priority, then dropdowns.
         * Factor out headings and otherwise take a long column.
-* Additions to Text area:
-    * Delete if 96 and 384 lines are exceeded.
-    * " vs " delimiter non-break space update.
+* Delete if 96 and 384 lines are exceeded in the respective text areas.
 * Add non-breakable spaces to [ ] to transition from 0.5 / 0.5 to 96/96 to 1/1
 * Extract pairings from bracketmaker URL.
