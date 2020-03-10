@@ -4,7 +4,6 @@
 
 * Settings Footer in output.
 * Add to input/output code:
-    * Put ‹vs› in the output.
     * Validation that each textarea has the right number of lines, vs each line, 2 @s each line.
     * Allow a single player as opposed to pairings.
     * Allow Byes.
