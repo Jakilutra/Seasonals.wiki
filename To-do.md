@@ -7,7 +7,6 @@
     * Validation that each textarea has the right number of vs each line.
     * Allow a single player as opposed to pairings.
     * Allow Byes.
-    * @ On/Off
     * Reverse functionality
         * Update current line numbers.
         * Settings Footer takes priority, then dropdowns.
