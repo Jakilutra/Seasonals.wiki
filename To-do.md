@@ -6,7 +6,7 @@
 * Add to input/output code:
     * Validation that each textarea has the right number of vs each line.
     * Allow a single player as opposed to pairings (.5 pairing).
-    * Allow Byes (bye as an exception and a .5 pairing)
+    * Allow Byes (bye as an @ exception and a .5 pairing)
     * Reverse functionality
         * Update current line numbers.
         * Settings Footer takes priority, then dropdowns.
