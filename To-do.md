@@ -4,8 +4,7 @@
 
 * Settings Footer in output.
 * Add to input/output code:
-    * Allow a single player as opposed to pairings (@ exception and .5 pairing).
-    * Allow Byes (/bye\s?\d+?/gi) as an @ exception and a .5 pairing)
+    * Allow single players (including byes) on the last line if a .5 pairing is valid.
     * Reverse functionality
         * Update current line numbers.
         * Settings Footer takes priority, then dropdowns.
