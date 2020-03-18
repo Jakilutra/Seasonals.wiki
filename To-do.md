@@ -4,7 +4,7 @@
 
 * Settings Footer in output.
 * Add to input/output code:
-    * Code 4 x 1.5, 4 x 0.5 and 2 x 1.5 cases.
+    * Code 4 x 1.5 and 2 x 1.5 cases.
     * Reverse functionality
         * Update current line numbers.
         * Settings Footer takes priority, then dropdowns.
