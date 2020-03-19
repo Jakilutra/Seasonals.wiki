@@ -4,7 +4,7 @@
 
 * Settings Footer in output.
 * Add to input/output code:
-    * Code 4 x 1.5 in even rounds.
+    * Code 2 x 3.0 in even rounds.
     * Code 4 x 1.5 and 2 x 1.5 cases in odd rounds.
     * Reverse functionality
         * Update current line numbers.
