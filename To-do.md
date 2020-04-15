@@ -12,4 +12,3 @@
 * Add non-breakable spaces to [ ] to transition from 0.5 / 0.5 to 96/96 to 1/1 and also RX to RXX.
 * Extract pairings from bracketmaker URL.
 * Fix 64/96 default bug.
-* Find solution for single line vs with double space and single space duality.
