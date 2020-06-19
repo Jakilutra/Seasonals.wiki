@@ -5,7 +5,7 @@
 * Example Functionality.
 * Reverse functionality
     * Update current line numbers.
-    * Settings Footer takes priority, then dropdowns.
+    * Config Footer takes priority, then dropdowns.
     * Factor out headings and otherwise take a long column.
 * Delete if 96 and 384 lines are exceeded in the respective text areas.
 * Add non-breakable spaces to [ ] to transition from 0.5 / 0.5 to 96/96 to 1/1 and also RX to RXX.
