@@ -2,7 +2,6 @@
 
 ### Pairings_Constructor_Tool
 
-* Settings Footer in output.
 * Example Functionality.
 * Reverse functionality
     * Update current line numbers.
