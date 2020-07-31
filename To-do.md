@@ -12,3 +12,4 @@
 * Extract pairings from bracketmaker URL.
 * Fix 64/96 default bug.
 * Loser Bracket R1 Winners Pairings -> Winner Bracket R1 Loser Pairings
+* Allow for Extensions.
